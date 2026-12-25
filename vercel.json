@@ -3,12 +3,12 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://floragate.web.id/",
+      "destination": "https://floragate.id/",
       "permanent": true
     },
     {
       "source": "/(.*)",
-      "destination": "https://floragate.web.id/$1",
+      "destination": "https://floragate.id/$1",
       "permanent": true
     }
   ]
